@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Photography by Stephen Wood.">
+<title>Photography | Stephen Wood</title>
+<style>
+:root{--navy:#142b45;--blue:#315b7d;--ink:#263443;--muted:#687786;--line:#dce3e9;--paper:#fff;--wash:#f4f7f9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:0 30px;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:700;letter-spacing:.02em;color:var(--navy);white-space:nowrap}
+nav{display:flex;gap:25px;flex-wrap:wrap}
+nav a{font-size:13px;font-weight:600;letter-spacing:.045em;text-transform:uppercase;color:#586879}
+nav a:hover{color:var(--navy);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:64px 30px 80px}
+.intro{padding:5px 0 30px;border-bottom:1px solid var(--line);margin-bottom:34px}
+.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--blue);font-weight:700;margin:0 0 14px}
+h1{font-size:36px;line-height:1.15;letter-spacing:-.035em;color:var(--navy);margin:0 0 12px}
+.lead{font-size:18px;line-height:1.75;color:#3d4d5d;max-width:720px;margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+figure{margin:0;min-width:0}
+.photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#e5ebef;border:1px solid var(--line);cursor:zoom-in}
+figcaption{padding:10px 2px 0}
+.caption-title{display:block;color:var(--navy);font-weight:650;font-size:14px}
+.caption-meta{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+footer{border-top:1px solid var(--line);padding:25px 30px;text-align:center;color:#8793a0;font-size:12px}
+.lightbox{position:fixed;inset:0;z-index:30;background:rgba(10,20,30,.92);display:none;align-items:center;justify-content:center;padding:30px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(94vw,1400px);max-height:86vh;object-fit:contain}
+.lightbox button{position:absolute;top:18px;right:24px;border:0;background:transparent;color:white;font-size:34px;cursor:pointer}
+.lightbox-caption{position:absolute;bottom:14px;left:20px;right:20px;text-align:center;color:#e7edf2;font-size:13px}
+@media(max-width:800px){.nav{padding:13px 20px;align-items:flex-start;flex-direction:column;gap:8px}nav{gap:13px}nav a{font-size:11px}.wrap{padding:42px 22px 60px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}h1{font-size:31px}}
+@media(max-width:480px){.gallery{grid-template-columns:1fr}.photo{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="nav">
+    <a class="brand" href="../">Stephen Wood</a>
+    <nav aria-label="Main navigation">
+      <a href="../">Professional Profile</a>
+      <a href="./" aria-current="page">Photography</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <p class="eyebrow">Selected photographs</p>
+    <h1>Photography</h1>
+    <p class="lead">A collection of photographs by Stephen Wood.</p>
+  </section>
+
+  <section class="gallery" aria-label="Photography gallery">
+    <!-- Add your image files to ../images/photography/ and update filenames and captions below. -->
+    <figure>
+      <img class="photo" src="../images/photography/photo-01.jpg" alt="Add a description of photograph 1" loading="lazy">
+      <figcaption><span class="caption-title">Jacobite Steam Train</span><span class="caption-meta">Scotland · 2018</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-02.jpg" alt="Add a description of photograph 2" loading="lazy">
+      <figcaption><span class="caption-title">Inveraray Castle</span><span class="caption-meta">Scotland · 2019</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-03.jpg" alt="Add a description of photograph 3" loading="lazy">
+      <figcaption><span class="caption-title">Yorkminster</span><span class="caption-meta">York, England · 2019</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-04.jpg" alt="Add a description of photograph 4" loading="lazy">
+      <figcaption><span class="caption-title">Whitby and the River Esk</span><span class="caption-meta">Whitby, England · 2019</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-05.jpg" alt="Add a description of photograph 5" loading="lazy">
+      <figcaption><span class="caption-title">The Seven Sisters</span><span class="caption-meta">England · 2022</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-06.jpg" alt="Add a description of photograph 6" loading="lazy">
+      <figcaption><span class="caption-title">Sunset on the Isle of Arran</span><span class="caption-meta">Isle of Arran, Scotland · 2022</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-07.jpg" alt="Add a description of photograph 7" loading="lazy">
+      <figcaption><span class="caption-title">On the way up Torc Mountain</span><span class="caption-meta">Killarney, Ireland · 2023</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-08.jpg" alt="Add a description of photograph 8" loading="lazy">
+      <figcaption><span class="caption-title">The Yorkshire Dales</span><span class="caption-meta">England · 2023</span></figcaption>
+    </figure>
+    <figure>
+      <img class="photo" src="../images/photography/photo-09.jpg" alt="Add a description of photograph 9" loading="lazy">
+      <figcaption><span class="caption-title">Buttermere and surrounding Fells</span><span class="caption-meta">England · 2024</span></figcaption>
+    </figure>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photograph">
+  <button type="button" aria-label="Close photograph" id="closeLightbox">&times;</button>
+  <img src="" alt="" id="lightboxImage">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<footer>© Stephen Wood, 2026</footer>
+<script>
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+const lightboxCaption = document.getElementById('lightboxCaption');
+
+document.querySelectorAll('.photo').forEach(photo => {
+  photo.addEventListener('click', () => {
+    lightboxImage.src = photo.src;
+    lightboxImage.alt = photo.alt;
+    const figure = photo.closest('figure');
+    lightboxCaption.textContent = figure.querySelector('figcaption').innerText;
+    lightbox.classList.add('open');
+  });
+});
+
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  lightboxImage.src = '';
+}
+document.getElementById('closeLightbox').addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', event => {
+  if (event.target === lightbox) closeLightbox();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeLightbox();
+});
+</script>
+</body>
+</html>
