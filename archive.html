@@ -1,0 +1,17 @@
+---
+layout: writing
+title: Writing archive
+permalink: /writing/archive/
+---
+<p><a href="{{ '/writing/' | relative_url }}">← Writing</a></p>
+<h1>Archive</h1>
+<p class="lead">All articles, newest first.</p>
+{% assign years = site.posts | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+{% for year in years %}
+<h2>{{ year.name }}</h2>
+<ul class="archive-list">
+{% for post in year.items %}
+<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+{% endfor %}
+</ul>
+{% endfor %}

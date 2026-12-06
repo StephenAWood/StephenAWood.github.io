@@ -1,0 +1,13 @@
+title: Stephen Wood
+url: "https://stephenwood.net"
+baseurl: ""
+timezone: America/Toronto
+permalink: /writing/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+repository: StephenAWood/StephenAWood.github.io
+description: Personal website of Stephen Wood
+exclude:
+  - README.txt
+  - Gemfile
+  - Gemfile.lock

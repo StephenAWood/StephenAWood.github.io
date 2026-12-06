@@ -1,0 +1,158 @@
+/* Photography gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.gallery figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: zoom-in;
+    transition: opacity 0.2s ease;
+}
+
+.gallery img:hover {
+    opacity: 0.85;
+}
+
+.gallery figcaption {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+
+/* Photographs within articles */
+
+.article-body img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 24px auto;
+    border-radius: 4px;
+}
+
+.article-body img.small {
+    width: 40%;
+}
+
+.article-body img.medium {
+    width: 65%;
+}
+
+.article-body img.large {
+    width: 100%;
+}
+
+
+/* Clickable photographs */
+
+.article-body img[data-preview],
+.photo-preview {
+    cursor: zoom-in;
+}
+
+.photo-preview {
+    display: block;
+}
+
+
+/* Lightbox */
+
+.photo-dialog {
+    border: 0;
+    background: #151515;
+    color: white;
+    padding: 16px;
+    max-width: 96vw;
+    max-height: 96vh;
+    overflow: auto;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.photo-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.88);
+}
+
+.photo-dialog img {
+    display: block;
+    max-width: 88vw;
+    max-height: 78vh;
+    object-fit: contain;
+    margin: auto;
+}
+
+.photo-dialog button {
+    display: block;
+    margin: 0 0 12px auto;
+    background: #333;
+    color: white;
+    border: 1px solid #888;
+    border-radius: 4px;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.photo-dialog p {
+    margin: 10px 0 0;
+    font-size: 14px;
+}
+
+.photo-dialog a {
+    color: white;
+}
+
+
+/* Tablet layout */
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+}
+
+
+/* Mobile article photographs */
+
+@media (max-width: 600px) {
+    .article-body img.small {
+        width: 65%;
+    }
+
+    .article-body img.medium {
+        width: 85%;
+    }
+}
+
+
+/* Phone gallery layout */
+
+@media (max-width: 480px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery img {
+        transition: none;
+    }
+}
