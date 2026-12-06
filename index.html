@@ -1,177 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Stephen Wood — chemistry, environmental modelling and nuclear operations.">
-<title>Stephen Wood | Professional Profile</title>
-<style>
-:root{--navy:#142b45;--blue:#315b7d;--ink:#263443;--muted:#687786;--line:#dce3e9;--paper:#fff;--wash:#f4f7f9;--accent:#9bb7ca}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:var(--blue);text-decoration:none}
-a:hover{text-decoration:underline}
-.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{max-width:1120px;margin:auto;padding:0 30px;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{font-weight:700;letter-spacing:.02em;color:var(--navy);white-space:nowrap}
-nav{display:flex;gap:25px;flex-wrap:wrap}
-nav a{font-size:13px;font-weight:600;letter-spacing:.045em;text-transform:uppercase;color:#586879}
-nav a:hover{color:var(--navy);text-decoration:none}
-.wrap{max-width:1120px;margin:0 auto;padding:64px 30px 80px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:68px}
-aside{align-self:start;position:sticky;top:100px}
-.headshot {
-    width: 116px;
-    height: 116px;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 50%;
-    display: block;
-    margin-bottom: 22px;
-    border: 4px solid white;
-    box-shadow: 0 0 0 1px #dce3e9;
-}
-aside h1{font-size:29px;line-height:1.16;letter-spacing:-.035em;color:var(--navy);margin:0 0 10px}
-.role{font-size:14px;line-height:1.55;color:var(--muted);margin:0 0 26px}
-.aside-rule{height:1px;background:var(--line);margin:22px 0}
-.contact{font-size:13px;line-height:2.1;color:var(--muted)}
-.contact a{display:block}
-.social{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;font-weight:600}
-main{min-width:0}
-.intro{padding:5px 0 34px;border-bottom:1px solid var(--line);margin-bottom:42px}
-.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--blue);font-weight:700;margin:0 0 14px}
-h2{font-size:25px;line-height:1.25;letter-spacing:-.025em;color:var(--navy);margin:0 0 19px}
-h3{font-size:17px;line-height:1.4;color:var(--navy);margin:0 0 3px}
-p{margin:0 0 15px}
-.lead{font-size:18px;line-height:1.75;color:#3d4d5d;max-width:760px}
-.section{margin:0 0 48px}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.section-head h2{margin:0}
-.entry{display:grid;grid-template-columns:145px minmax(0,1fr);gap:22px;padding:0 0 25px;margin:0 0 25px;border-bottom:1px solid #e8edf1}
-.entry:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
-.date{font-size:12px;line-height:1.6;color:var(--muted);font-weight:650;letter-spacing:.025em;padding-top:3px}
-.org{font-size:14px;color:var(--muted);margin:1px 0 9px}
-ul{margin:8px 0 0;padding-left:19px}
-li{padding-left:3px;margin:4px 0}
-.education .entry{padding-bottom:20px;margin-bottom:20px}
-.thesis{font-size:14px;color:#526273;margin-top:7px}
-.pub{padding:0 0 19px;margin:0 0 19px;border-bottom:1px solid #e8edf1;font-size:14px;line-height:1.65}
-.pub:last-child{border:0;margin:0;padding:0}
-.pub-title{display:block;color:var(--ink);font-weight:600;margin:3px 0}
-.pub-meta{color:var(--muted);font-size:13px}
-.teaching-group{margin:0 0 24px}
-.teaching-group h3{margin-bottom:10px}
-.teaching-group ul{font-size:14px}
-footer{border-top:1px solid var(--line);padding:25px 30px;text-align:center;color:#8793a0;font-size:12px}
-@media(max-width:800px){
- .nav{padding:0 20px;align-items:flex-start;flex-direction:column;gap:8px;padding-top:13px;padding-bottom:12px}
- nav{gap:13px}
- nav a{font-size:11px}
- .wrap{display:block;padding:38px 22px 60px}
- aside{position:static;margin-bottom:42px;padding-bottom:28px;border-bottom:1px solid var(--line)}
- .monogram{width:54px;height:54px;font-size:18px;margin-bottom:15px}
- aside h1{font-size:26px}
- .aside-rule{display:none}
- .contact{display:flex;gap:14px;flex-wrap:wrap;margin:15px 0}
- .contact a{display:inline}
- .entry{grid-template-columns:1fr;gap:5px}
- .date{padding:0}
- .lead{font-size:17px}
-}
-@media print{
- body{background:white}
- .topbar{position:static}
- .wrap{display:block;padding:25px;max-width:none}
- aside{position:static;margin-bottom:35px}
- nav,.social{display:none}
- .section,.entry,.pub{break-inside:avoid}
-}
-</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Stephen Wood — chemistry, environmental modelling and nuclear operations." name="description"/>
+<title>Stephen Wood</title>
+<style> :root{color-scheme:light dark;--bg:#faf9f6;--ink:#222724;--muted:#626b66;--line:#dcded8;--accent:#34634e;--panel:#f0f1eb} @media(prefers-color-scheme:dark){:root{--bg:#171a18;--ink:#e9ece6;--muted:#aeb8af;--line:#383e38;--accent:#a8d5b8;--panel:#222823}} *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:24px} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} a{color:var(--accent);text-underline-offset:4px} a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px} .nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 32px;border-bottom:1px solid var(--line)} .brand{font-weight:700;color:var(--ink);text-decoration:none} nav,.contact{display:flex;gap:20px;flex-wrap:wrap} nav a,.contact a{font-size:14px;text-decoration:none} .wrap{max-width:1100px;margin:auto;padding:64px 32px 80px} aside{display:grid;grid-template-columns:1fr 150px;column-gap:36px;align-items:center;padding-bottom:48px;border-bottom:1px solid var(--line);margin-bottom:48px} .headshot{grid-column:2;grid-row:1/4;width:150px;height:150px;object-fit:cover;border-radius:50%} h1{font-size:clamp(42px,7vw,76px);letter-spacing:-.065em;line-height:1.05;margin:0 0 12px;font-weight:650} .role{font-size:20px;color:var(--muted);margin:0 0 18px} .contact{grid-column:1} main{max-width:850px;margin:auto} h2{font:400 34px/1.2 Georgia,serif;letter-spacing:-.025em;margin:0 0 24px} h3{font-size:17px;line-height:1.4;margin:0 0 5px} p{margin:0 0 16px} .lead{font-size:19px} .eyebrow,.date{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:600} .section{margin-bottom:56px} .section-head{border-bottom:1px solid var(--line);margin-bottom:24px} .entry{display:grid;grid-template-columns:160px 1fr;gap:24px;padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)} .org,.pub-meta,.thesis{color:var(--muted);font-size:14px} ul{padding-left:20px;margin:8px 0} .pub{padding:20px 0;border-bottom:1px solid var(--line);font-size:14px} .pub-title{display:block;font:400 21px/1.4 Georgia,serif;margin:6px 0} .pub-meta{display:block} .teaching-group{margin:24px 0} footer{border-top:1px solid var(--line);text-align:center;padding:24px;color:var(--muted);font-size:13px} .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px} .gallery img{width:100%;height:auto;display:block;border-radius:4px} figure{margin:0} figcaption{color:var(--muted);font-size:14px} @media(max-width:650px){.nav{align-items:flex-start;flex-direction:column;gap:12px;padding:18px 22px} nav{gap:12px}.wrap{padding:36px 22px} aside{grid-template-columns:1fr 88px;gap:12px}.headshot{width:88px;height:88px;grid-row:1/3}.contact{grid-column:1/-1;gap:12px}.entry{grid-template-columns:1fr;gap:5px} h2{font-size:29px}} @media print{nav,.contact{display:none}.wrap{padding:0}.entry,.pub{break-inside:avoid}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
 <header class="topbar">
- <div class="nav">
-  <a class="brand" href="#top">Stephen Wood</a>
-  <nav aria-label="Main navigation">
-   <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="photography/">Photography</a>
-  </nav>
- </div>
+<div class="nav">
+<a class="brand" href="index.html">Stephen Wood</a>
+<nav aria-label="Main navigation">
+<a href="index.html#about">About</a><a href="index.html#education">Education</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Publications</a><a href="index.html#teaching">Teaching</a>
+<a href="photography.html">Photography</a><a href="/writing/">Writing</a></nav>
+</div>
 </header>
 <div class="wrap" id="top">
- <aside>
-  <img class="headshot" src="images/avatar.png" alt="Stephen Wood">
-  <h1>Stephen Wood</h1>
-  <p class="role">Nuclear Operations</p>
-  <div class="contact">
-   <a href="mailto:s@stephenwood.net">s@stephenwood.net</a>
-   <a href="https://www.linkedin.com/in/stephen-wood-896551397" target="_blank" rel="noopener">LinkedIn</a>
-   <a href="https://github.com/StephenAWood" target="_blank" rel="noopener">GitHub</a>
-   <a href="https://instagram.com/wood_stephen/" target="_blank" rel="noopener">Instagram</a>
-  </div>
-  <div class="aside-rule"></div>
-  
- </aside>
- <main>
-  <section class="intro section" id="about">
-   <p class="eyebrow">Professional profile</p>
-   <h2>About Me</h2>
-   <p class="lead">Stephen grew up in Whitby, Ontario, and earned his BSc in Chemistry from Carleton University in Ottawa. During his undergraduate co-op work terms, he gained hands-on experience in analytical chemistry method development. He went on to complete a Master of Science in Environmental Chemistry at the University of Toronto under the supervision of Professor Frank Wania, where his thesis and publications focused on mechanistic modelling of human exposure to persistent organic pollutants.</p>
-   <p>Transitioning from academia, Stephen is now training to become an Authorized Nuclear Operator at Ontario Power Generation's Darlington Nuclear Generating Station, leveraging his science background in a high-responsibility operational role. Outside of work, he enjoys hiking, camping, and traveling with his wife and 3 children.</p>
-  </section>
-
-  <section class="section education" id="education">
-   <div class="section-head"><h2>Education</h2></div>
-   <div class="entry">
-    <div class="date">2013 – 2016</div>
-    <div><h3>University of Toronto</h3><p class="org">Toronto, ON</p><p>Master of Science in Environmental Chemistry</p><p class="thesis">Thesis: <a href="http://hdl.handle.net/1807/76150" target="_blank" rel="noopener">Mechanistic Modelling in Support of Human Biomonitoring</a></p><ul><li>Published 2 peer-reviewed research papers and presented at 3 international conferences</li></ul></div>
-   </div>
-   <div class="entry">
-    <div class="date">2008 – 2013</div>
-    <div><h3>Carleton University</h3><p class="org">Ottawa, ON</p><p>Honours Bachelor of Science in Chemistry (Highest Honours), Co-op Program</p><p class="thesis">Thesis: Application of TrEnDi to complex peptide samples: optimization of chemistry and evaluation of feasibility towards global proteomics</p></div>
-   </div>
-  </section>
-
-  <section class="section" id="experience">
-   <div class="section-head"><h2>Experience</h2></div>
-   <div class="entry"><div class="date">Sep 2025 – Present</div><div><h3>Authorized Nuclear Operator in Training</h3><p class="org">Darlington Nuclear, Ontario Power Generation · Bowmanville, ON</p><ul><li>Attend training to operate and monitor nuclear plant systems at the authorized staff level</li><li>Develop proficiency in control room operations, plant configuration, and plant response under normal and abnormal conditions</li></ul></div></div>
-   <div class="entry"><div class="date">Apr 2024 – Jun 2025</div><div><h3>Field Shift Operating Supervisor (rotation)</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Lead a team of nuclear operators and supervising nuclear operators to ensure safe, reliable plant operation</li><li>Fostered teamwork and collaboration across operations, maintenance, and technical staff to achieve operating goals</li><li>Communicated effectively during shift turnover, transient conditions, and briefings to support informed decision-making</li></ul></div></div>
-   <div class="entry"><div class="date">Jun 2022 – Sep 2025</div><div><h3>Supervising Nuclear Operator</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Utilize operator fundamentals, human performance tools, and approved operating procedures to monitor and control reactor and conventional plant equipment</li><li>Perform safety system tests using clear, effective communication with main control room operators</li><li>Work as a team to complete significant and complex plant evolutions</li><li>Review work plan for the shift, prioritizing tasks and assignments effectively</li><li>Provide mentorship of new operations staff</li><li>Responsible for writing and applying isolations for plant equipment to establish safe working conditions for maintenance personnel</li></ul></div></div>
-   <div class="entry"><div class="date">Jun 2018 – May 2022</div><div><h3>Nuclear Operator</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Operated and monitored the reactor unit and conventional unit in accordance with approved procedures</li></ul></div></div>
-   <div class="entry"><div class="date">Sep 2016 – May 2018</div><div><h3>Nuclear Operator in Training</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Attended science fundamentals courses and generating unit operator training courses</li></ul></div></div>
-   <div class="entry"><div class="date">Various dates 2010-2013</div><div><h3>Teaching Assistant</h3><p class="org">University of Toronto and Carleton University</p><ul><li>Taught in undergraduate chemistry lab courses (1st and 2nd year) in an enthusiastic manner</li><li>Guided students in developing their understanding of chemical reactions, supervised students performing experiments, demonstrated proper organic chemistry techniques, and graded lab reports</li></ul></div></div>
-   <div class="entry"><div class="date">5 work terms · 20 months</div><div><h3>Research Assistant</h3><p class="org">Undergraduate Co-operative Education Program</p><ul><li>Iogen Corporation, National Research Council, Health Canada, University of Ottawa</li><li>Focused on analytical chemistry method development</li></ul></div></div>
-  </section>
-
-  <section class="section" id="publications">
-   <div class="section-head"><h2>Peer-reviewed scientific publications</h2></div>
-   <div class="pub">Dzierlenga, M.W., M. Yoon, F. Wania, P.L. Ward, J.M. Armitage, S.A. Wood, H.J. Clewell, M.P. Longnecker.<span class="pub-title">Quantitative bias analysis of the association of 2,2′,4,4′,5,5′-hexachlorobiphenyl (PCB 153) and type 2 diabetes mellitus</span><span class="pub-meta">Environ. Int. 2019, 125, 291-299 · <a href="https://doi.org/10.1016/j.envint.2018.12.036" target="_blank" rel="noopener">DOI</a></span></div>
-   <div class="pub">Wang, C., T. Yuan, S.A. Wood, K.-U. Goss, J. Li, Q. Ying, F. Wania.<span class="pub-title">Uncertain Henry’s law constants compromise equilibrium partitioning calculations of atmospheric oxidation products</span><span class="pub-meta">Atmos. Chem. Phys. 2017, 17, 7529-7540 · <a href="https://doi.org/10.5194/acp-17-7529-2017" target="_blank" rel="noopener">DOI</a></span></div>
-   <div class="pub">Wood, S.A., F. Xu, J.M. Armitage, F. Wania.<span class="pub-title">Unravelling the relationship between body mass index and polychlorinated biphenyl concentrations using a mechanistic model</span><span class="pub-meta">Environ. Sci. Technol. 2016, 50, 10055-10064 · <a href="https://doi.org/10.1021/acs.est.6b01961" target="_blank" rel="noopener">DOI</a></span></div>
-   <div class="pub">Wood, S.A., J.M. Armitage, M.J. Binnington, F. Wania.<span class="pub-title">Deterministic Modeling of the Exposure of Individual Participants in the National Health and Nutrition Examination Survey (NHANES) to Polychlorinated Biphenyls</span><span class="pub-meta">Environ. Sci.: Processes Impacts 2016, 18, 1157-1168 · <a href="https://doi.org/10.1039/C6EM00424E" target="_blank" rel="noopener">DOI</a></span></div>
-   <div class="pub">Mirali, M., S.J. Ambrose, S.A. Wood, A. Vandenberg, R.W. Purves.<span class="pub-title">Development of a fast extraction method and optimization of liquid chromatography–mass spectrometry for the analysis of phenolic compounds in lentil seed coats</span><span class="pub-meta">J. Chrom. B 2014, 969, 149-161 · <a href="https://doi.org/10.1016/j.jchromb.2014.08.007" target="_blank" rel="noopener">DOI</a></span></div>
-  </section>
-
-  <section class="section" id="teaching">
-   <div class="section-head"><h2>Teaching Experience</h2></div>
-   <div class="teaching-group"><h3>University of Toronto <span class="org">(Graduate Teaching Assistant)</span></h3><ul>
-    <li>Laboratory TA, Organic Chemistry II (CHMB42), Summer 2016, 40 hours instruction</li>
-    <li>Tutorial TA, Introduction to Scientific Computing (PSCB57), Fall 2015, 22 hours instruction</li>
-    <li>Tutorial TA, Introduction to Programming (CSCA20), Fall 2015, 22 hours instruction</li>
-    <li>Tutorial TA, Introduction to Scientific Computing (PSCB57), Fall 2014, 11 hours instruction</li>
-    <li>Laboratory TA, Organic Chemistry I (CHMB41), Winter 2014, 66 hours instruction</li>
-    <li>Laboratory TA, Organic Chemistry I (CHMB41), Fall 2013, 44 hours instruction</li>
-    <li>Tutorial TA, Thermodynamics and Kinetics (CHMB20), Fall 2013, 17 hours instruction</li>
-   </ul></div>
-   <div class="teaching-group"><h3>Carleton University <span class="org">(Undergraduate Teaching Assistant)</span></h3><ul>
-    <li>Laboratory TA, Organic Chemistry I (CHEM2203), Summer 2013, 33 hours instruction</li>
-    <li>Laboratory TA, Organic Chemistry II (CHEM2204), Winter 2013, 33 hours instruction</li>
-    <li>Laboratory TA, General Chemistry II (CHEM1002), Winter 2013, 33 hours instruction</li>
-    <li>Laboratory TA, General Chemistry I (CHEM1001), Fall 2012, 33 hours instruction</li>
-   </ul></div>
-  </section>
- </main>
+<aside>
+<img alt="Stephen Wood" class="headshot" src="images/avatar.png"/>
+<h1>Stephen Wood</h1>
+<p class="role">Nuclear operations · Environmental chemistry</p>
+<div class="contact">
+<a href="mailto:s@stephenwood.net">s@stephenwood.net</a>
+<a href="https://www.linkedin.com/in/stephen-wood-896551397" rel="noopener" target="_blank">LinkedIn</a>
+<a href="https://github.com/StephenAWood" rel="noopener" target="_blank">GitHub</a>
+<a href="https://instagram.com/wood_stephen/" rel="noopener" target="_blank">Instagram</a>
+</div>
+<div class="aside-rule"></div>
+</aside>
+<main>
+<section class="intro section" id="about">
+<p class="eyebrow">Professional profile</p>
+<h2>About Me</h2>
+<p class="lead">Stephen grew up in Whitby, Ontario, and earned his BSc in Chemistry from Carleton University in Ottawa. During his undergraduate co-op work terms, he gained hands-on experience in analytical chemistry method development. He went on to complete a Master of Science in Environmental Chemistry at the University of Toronto under the supervision of Professor <a href="https://www.utsc.utoronto.ca/labs/wania/">Frank Wania</a>, where his thesis and publications focused on mechanistic modelling of human exposure to persistent organic pollutants.</p>
+<p>Transitioning from academia, Stephen is now training to become an Authorized Nuclear Operator at Ontario Power Generation's Darlington Nuclear Generating Station, leveraging his science background in a high-responsibility operational role. Outside of work, he enjoys hiking, camping, and traveling with his wife and 3 children.</p>
+</section>
+<section class="section education" id="education">
+<div class="section-head"><h2>Education</h2></div>
+<div class="entry">
+<div class="date">2013 – 2016</div>
+<div><h3>University of Toronto</h3><p class="org">Toronto, ON</p><p>Master of Science in Environmental Chemistry</p><p class="thesis">Thesis: <a href="http://hdl.handle.net/1807/76150" rel="noopener" target="_blank">Mechanistic Modelling in Support of Human Biomonitoring</a></p><ul><li>Published 2 peer-reviewed research papers and presented at 3 international conferences</li></ul></div>
+</div>
+<div class="entry">
+<div class="date">2008 – 2013</div>
+<div><h3>Carleton University</h3><p class="org">Ottawa, ON</p><p>Honours Bachelor of Science in Chemistry (Highest Honours), Co-op Program</p><p class="thesis">Thesis: Application of TrEnDi to complex peptide samples: optimization of chemistry and evaluation of feasibility towards global proteomics</p></div>
+</div>
+</section>
+<section class="section" id="experience">
+<div class="section-head"><h2>Experience</h2></div>
+<div class="entry"><div class="date">Sep 2025 – Present</div><div><h3>Authorized Nuclear Operator in Training</h3><p class="org">Darlington Nuclear, Ontario Power Generation · Bowmanville, ON</p><ul><li>Attend training to operate and monitor nuclear plant systems at the authorized staff level</li><li>Develop proficiency in control room operations, plant configuration, and plant response under normal and abnormal conditions</li></ul></div></div>
+<div class="entry"><div class="date">Apr 2024 – Jun 2025</div><div><h3>Field Shift Operating Supervisor (rotation)</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Lead a team of nuclear operators and supervising nuclear operators to ensure safe, reliable plant operation</li><li>Fostered teamwork and collaboration across operations, maintenance, and technical staff to achieve operating goals</li><li>Communicated effectively during shift turnover, transient conditions, and briefings to support informed decision-making</li></ul></div></div>
+<div class="entry"><div class="date">Jun 2022 – Sep 2025</div><div><h3>Supervising Nuclear Operator</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Utilize operator fundamentals, human performance tools, and approved operating procedures to monitor and control reactor and conventional plant equipment</li><li>Perform safety system tests using clear, effective communication with main control room operators</li><li>Work as a team to complete significant and complex plant evolutions</li><li>Review work plan for the shift, prioritizing tasks and assignments effectively</li><li>Provide mentorship of new operations staff</li><li>Responsible for writing and applying isolations for plant equipment to establish safe working conditions for maintenance personnel</li></ul></div></div>
+<div class="entry"><div class="date">Jun 2018 – May 2022</div><div><h3>Nuclear Operator</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Operated and monitored the reactor unit and conventional unit in accordance with approved procedures</li></ul></div></div>
+<div class="entry"><div class="date">Sep 2016 – May 2018</div><div><h3>Nuclear Operator in Training</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Attended science fundamentals courses and generating unit operator training courses</li></ul></div></div>
+<div class="entry"><div class="date">Various dates 2010-2013</div><div><h3>Teaching Assistant</h3><p class="org">University of Toronto and Carleton University</p><ul><li>Taught in undergraduate chemistry lab courses (1st and 2nd year) in an enthusiastic manner</li><li>Guided students in developing their understanding of chemical reactions, supervised students performing experiments, demonstrated proper organic chemistry techniques, and graded lab reports</li></ul></div></div>
+<div class="entry"><div class="date">5 work terms · 20 months</div><div><h3>Research Assistant</h3><p class="org">Undergraduate Co-operative Education Program</p><ul><li>Iogen Corporation, National Research Council, Health Canada, University of Ottawa</li><li>Focused on analytical chemistry method development</li></ul></div></div>
+</section>
+<section class="section" id="publications">
+<div class="section-head"><h2>Peer-reviewed scientific publications</h2></div>
+<div class="pub">Dzierlenga, M.W., M. Yoon, F. Wania, P.L. Ward, J.M. Armitage, S.A. Wood, H.J. Clewell, M.P. Longnecker.<span class="pub-title">Quantitative bias analysis of the association of 2,2′,4,4′,5,5′-hexachlorobiphenyl (PCB 153) and type 2 diabetes mellitus</span><span class="pub-meta">Environ. Int. 2019, 125, 291-299 · <a href="https://doi.org/10.1016/j.envint.2018.12.036" rel="noopener" target="_blank">DOI</a></span></div>
+<div class="pub">Wang, C., T. Yuan, S.A. Wood, K.-U. Goss, J. Li, Q. Ying, F. Wania.<span class="pub-title">Uncertain Henry’s law constants compromise equilibrium partitioning calculations of atmospheric oxidation products</span><span class="pub-meta">Atmos. Chem. Phys. 2017, 17, 7529-7540 · <a href="https://doi.org/10.5194/acp-17-7529-2017" rel="noopener" target="_blank">DOI</a></span></div>
+<div class="pub">Wood, S.A., F. Xu, J.M. Armitage, F. Wania.<span class="pub-title">Unravelling the relationship between body mass index and polychlorinated biphenyl concentrations using a mechanistic model</span><span class="pub-meta">Environ. Sci. Technol. 2016, 50, 10055-10064 · <a href="https://doi.org/10.1021/acs.est.6b01961" rel="noopener" target="_blank">DOI</a></span></div>
+<div class="pub">Wood, S.A., J.M. Armitage, M.J. Binnington, F. Wania.<span class="pub-title">Deterministic Modeling of the Exposure of Individual Participants in the National Health and Nutrition Examination Survey (NHANES) to Polychlorinated Biphenyls</span><span class="pub-meta">Environ. Sci.: Processes Impacts 2016, 18, 1157-1168 · <a href="https://doi.org/10.1039/C6EM00424E" rel="noopener" target="_blank">DOI</a></span></div>
+<div class="pub">Mirali, M., S.J. Ambrose, S.A. Wood, A. Vandenberg, R.W. Purves.<span class="pub-title">Development of a fast extraction method and optimization of liquid chromatography–mass spectrometry for the analysis of phenolic compounds in lentil seed coats</span><span class="pub-meta">J. Chrom. B 2014, 969, 149-161 · <a href="https://doi.org/10.1016/j.jchromb.2014.08.007" rel="noopener" target="_blank">DOI</a></span></div>
+</section>
+<section class="section" id="teaching">
+<div class="section-head"><h2>Teaching Experience</h2></div>
+<div class="teaching-group"><h3>University of Toronto <span class="org">(Graduate Teaching Assistant)</span></h3><ul>
+<li>Laboratory TA, Organic Chemistry II (CHMB42), Summer 2016, 40 hours instruction</li>
+<li>Tutorial TA, Introduction to Scientific Computing (PSCB57), Fall 2015, 22 hours instruction</li>
+<li>Tutorial TA, Introduction to Programming (CSCA20), Fall 2015, 22 hours instruction</li>
+<li>Tutorial TA, Introduction to Scientific Computing (PSCB57), Fall 2014, 11 hours instruction</li>
+<li>Laboratory TA, Organic Chemistry I (CHMB41), Winter 2014, 66 hours instruction</li>
+<li>Laboratory TA, Organic Chemistry I (CHMB41), Fall 2013, 44 hours instruction</li>
+<li>Tutorial TA, Thermodynamics and Kinetics (CHMB20), Fall 2013, 17 hours instruction</li>
+</ul></div>
+<div class="teaching-group"><h3>Carleton University <span class="org">(Undergraduate Teaching Assistant)</span></h3><ul>
+<li>Laboratory TA, Organic Chemistry I (CHEM2203), Summer 2013, 33 hours instruction</li>
+<li>Laboratory TA, Organic Chemistry II (CHEM2204), Winter 2013, 33 hours instruction</li>
+<li>Laboratory TA, General Chemistry II (CHEM1002), Winter 2013, 33 hours instruction</li>
+<li>Laboratory TA, General Chemistry I (CHEM1001), Fall 2012, 33 hours instruction</li>
+</ul></div>
+</section>
+</main>
 </div>
 <footer>© Stephen Wood, 2026</footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4973c02eadee41f9b10ef1783a3bae6a"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "4973c02eadee41f9b10ef1783a3bae6a"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
