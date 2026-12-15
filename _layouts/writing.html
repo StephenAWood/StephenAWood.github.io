@@ -1,7 +1,10 @@
 <!doctype html><html lang="en"><head>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ page.title | escape }} · Stephen Wood</title>{% feed_meta %}<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/photo-preview.css' | relative_url }}">
-<script defer src="{{ '/assets/photo-preview.js' | relative_url }}"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ page.title | escape }} · Stephen Wood</title>{% feed_meta %}
+{% assign asset_version = site.time | date: '%s' %}
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ asset_version }}">
+<link rel="stylesheet" href="{{ '/assets/photo-preview.css' | relative_url }}?v={{ asset_version }}">
+<script defer src="{{ '/assets/photo-preview.js' | relative_url }}?v={{ asset_version }}"></script>
 </head>
 <body>
 {% include navigation.html %}
