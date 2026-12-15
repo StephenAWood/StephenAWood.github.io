@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% if page.photo_preview %}
+    <link rel="stylesheet" href="{{ '/assets/photo-preview.css' | relative_url }}">
+    <script defer src="{{ '/assets/photo-preview.js' | relative_url }}"></script>
+  {% endif %}
+</head>
+<body>
+  {% include navigation.html %}
+  <div class="wrap" id="top">
+    <main class="{{ page.section }}">
+      {{ content }}
+    </main>
+  </div>
+  <footer>© Stephen Wood, {{ site.time | date: "%Y" }}</footer>
+  <!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "4973c02eadee41f9b10ef1783a3bae6a"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

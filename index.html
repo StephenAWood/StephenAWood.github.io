@@ -1,99 +1,35 @@
 ---
+layout: page
+title: Stephen Wood
+description: Stephen Wood — chemistry, environmental modelling and nuclear operations.
+section: about
+permalink: /
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Stephen Wood — chemistry, environmental modelling and nuclear operations." name="description"/>
-<meta property="og:type" content="website"/>
-<meta property="og:title" content="Stephen Wood"/>
-<meta property="og:description" content="Stephen Wood — chemistry, environmental modelling and nuclear operations."/>
-<meta property="og:url" content="{{ '/' | absolute_url }}"/>
-<meta name="twitter:card" content="summary"/>
-<title>Stephen Wood</title>
-<link rel="stylesheet" href="/assets/site.css">
-</head>
-<body>
-<header class="topbar">
-<div class="nav">
-<a class="brand" href="index.html">Stephen Wood</a>
-<nav aria-label="Main navigation">
-<a href="index.html#about">About</a><a href="index.html#education">Education</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Publications</a><a href="index.html#teaching">Teaching</a>
-<a href="photography.html">Photography</a><a href="/writing/">Writing</a></nav>
-</div>
+<script>
+  // Keep bookmarks to sections of the former one-page CV working.
+  function followCVBookmark() {
+    if (['#experience', '#education', '#publications', '#teaching'].includes(location.hash)) {
+      location.replace("{{ '/cv/' | relative_url }}" + location.hash);
+    }
+  }
+  followCVBookmark();
+  window.addEventListener('hashchange', followCVBookmark);
+</script>
+
+<header class="profile" id="about">
+  <img class="headshot" src="{{ '/images/avatar.png' | relative_url }}" alt="Stephen Wood" width="150" height="150">
+  <h1>Stephen Wood</h1>
+  <p class="role">Nuclear operations · Environmental chemistry</p>
+  <div class="contact">
+    <a href="mailto:s@stephenwood.net">s@stephenwood.net</a>
+    <a href="https://www.linkedin.com/in/stephen-wood-896551397" rel="noopener" target="_blank">LinkedIn</a>
+    <a href="https://github.com/StephenAWood" rel="noopener" target="_blank">GitHub</a>
+    <a href="https://instagram.com/wood_stephen/" rel="noopener" target="_blank">Instagram</a>
+  </div>
 </header>
-<div class="wrap" id="top">
-<aside>
-<img alt="Stephen Wood" class="headshot" src="images/avatar.png"/>
-<h1>Stephen Wood</h1>
-<p class="role">Nuclear operations · Environmental chemistry</p>
-<div class="contact">
-<a href="mailto:s@stephenwood.net">s@stephenwood.net</a>
-<a href="https://www.linkedin.com/in/stephen-wood-896551397" rel="noopener" target="_blank">LinkedIn</a>
-<a href="https://github.com/StephenAWood" rel="noopener" target="_blank">GitHub</a>
-<a href="https://instagram.com/wood_stephen/" rel="noopener" target="_blank">Instagram</a>
+
+<div class="bio">
+  <p class="lead">Stephen grew up in Whitby, Ontario, and earned his BSc in Chemistry from Carleton University in Ottawa. During his undergraduate co-op work terms, he gained hands-on experience in analytical chemistry method development. He went on to complete a Master of Science in Environmental Chemistry at the University of Toronto under the supervision of Professor <a href="https://www.utsc.utoronto.ca/labs/wania/">Frank Wania</a>, where his thesis and publications focused on mechanistic modelling of human exposure to persistent organic pollutants.</p>
+  <p>Transitioning from academia, Stephen is now training to become an Authorized Nuclear Operator at Ontario Power Generation's Darlington Nuclear Generating Station, leveraging his science background in a high-responsibility operational role. Outside of work, he enjoys hiking, camping, and traveling with his wife and 3 children.</p>
+  <a class="cv-link" href="{{ '/cv/' | relative_url }}">View my CV <span aria-hidden="true">→</span></a>
 </div>
-<div class="aside-rule"></div>
-</aside>
-<main>
-<section class="intro section" id="about">
-<p class="eyebrow">Professional profile</p>
-<h2>About Me</h2>
-<p class="lead">Stephen grew up in Whitby, Ontario, and earned his BSc in Chemistry from Carleton University in Ottawa. During his undergraduate co-op work terms, he gained hands-on experience in analytical chemistry method development. He went on to complete a Master of Science in Environmental Chemistry at the University of Toronto under the supervision of Professor <a href="https://www.utsc.utoronto.ca/labs/wania/">Frank Wania</a>, where his thesis and publications focused on mechanistic modelling of human exposure to persistent organic pollutants.</p>
-<p>Transitioning from academia, Stephen is now training to become an Authorized Nuclear Operator at Ontario Power Generation's Darlington Nuclear Generating Station, leveraging his science background in a high-responsibility operational role. Outside of work, he enjoys hiking, camping, and traveling with his wife and 3 children.</p>
-</section>
-<section class="section education" id="education">
-<div class="section-head"><h2>Education</h2></div>
-<div class="entry">
-<div class="date">2013 – 2016</div>
-<div><h3>University of Toronto</h3><p class="org">Toronto, ON</p><p>Master of Science in Environmental Chemistry</p><p class="thesis">Thesis: <a href="http://hdl.handle.net/1807/76150" rel="noopener" target="_blank">Mechanistic Modelling in Support of Human Biomonitoring</a></p><ul><li>Published 2 peer-reviewed research papers and presented at 3 international conferences</li></ul></div>
-</div>
-<div class="entry">
-<div class="date">2008 – 2013</div>
-<div><h3>Carleton University</h3><p class="org">Ottawa, ON</p><p>Honours Bachelor of Science in Chemistry (Highest Honours), Co-op Program</p><p class="thesis">Thesis: Application of TrEnDi to complex peptide samples: optimization of chemistry and evaluation of feasibility towards global proteomics</p></div>
-</div>
-</section>
-<section class="section" id="experience">
-<div class="section-head"><h2>Experience</h2></div>
-<div class="entry"><div class="date">Sep 2025 – Present</div><div><h3>Authorized Nuclear Operator in Training</h3><p class="org">Darlington Nuclear, Ontario Power Generation · Bowmanville, ON</p><ul><li>Attend training to operate and monitor nuclear plant systems at the authorized staff level</li><li>Develop proficiency in control room operations, plant configuration, and plant response under normal and abnormal conditions</li></ul></div></div>
-<div class="entry"><div class="date">Apr 2024 – Jun 2025</div><div><h3>Field Shift Operating Supervisor (rotation)</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Lead a team of nuclear operators and supervising nuclear operators to ensure safe, reliable plant operation</li><li>Fostered teamwork and collaboration across operations, maintenance, and technical staff to achieve operating goals</li><li>Communicated effectively during shift turnover, transient conditions, and briefings to support informed decision-making</li></ul></div></div>
-<div class="entry"><div class="date">Jun 2022 – Sep 2025</div><div><h3>Supervising Nuclear Operator</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Utilize operator fundamentals, human performance tools, and approved operating procedures to monitor and control reactor and conventional plant equipment</li><li>Perform safety system tests using clear, effective communication with main control room operators</li><li>Work as a team to complete significant and complex plant evolutions</li><li>Review work plan for the shift, prioritizing tasks and assignments effectively</li><li>Provide mentorship of new operations staff</li><li>Responsible for writing and applying isolations for plant equipment to establish safe working conditions for maintenance personnel</li></ul></div></div>
-<div class="entry"><div class="date">Jun 2018 – May 2022</div><div><h3>Nuclear Operator</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Operated and monitored the reactor unit and conventional unit in accordance with approved procedures</li></ul></div></div>
-<div class="entry"><div class="date">Sep 2016 – May 2018</div><div><h3>Nuclear Operator in Training</h3><p class="org">Pickering Nuclear, Ontario Power Generation · Pickering, ON</p><ul><li>Attended science fundamentals courses and generating unit operator training courses</li></ul></div></div>
-<div class="entry"><div class="date">Various dates 2010-2013</div><div><h3>Teaching Assistant</h3><p class="org">University of Toronto and Carleton University</p><ul><li>Taught in undergraduate chemistry lab courses (1st and 2nd year) in an enthusiastic manner</li><li>Guided students in developing their understanding of chemical reactions, supervised students performing experiments, demonstrated proper organic chemistry techniques, and graded lab reports</li></ul></div></div>
-<div class="entry"><div class="date">5 work terms · 20 months</div><div><h3>Research Assistant</h3><p class="org">Undergraduate Co-operative Education Program</p><ul><li>Iogen Corporation, National Research Council, Health Canada, University of Ottawa</li><li>Focused on analytical chemistry method development</li></ul></div></div>
-</section>
-<section class="section" id="publications">
-<div class="section-head"><h2>Peer-reviewed scientific publications</h2></div>
-<div class="pub">Dzierlenga, M.W., M. Yoon, F. Wania, P.L. Ward, J.M. Armitage, S.A. Wood, H.J. Clewell, M.P. Longnecker.<span class="pub-title">Quantitative bias analysis of the association of 2,2′,4,4′,5,5′-hexachlorobiphenyl (PCB 153) and type 2 diabetes mellitus</span><span class="pub-meta">Environ. Int. 2019, 125, 291-299 · <a href="https://doi.org/10.1016/j.envint.2018.12.036" rel="noopener" target="_blank">DOI</a></span></div>
-<div class="pub">Wang, C., T. Yuan, S.A. Wood, K.-U. Goss, J. Li, Q. Ying, F. Wania.<span class="pub-title">Uncertain Henry’s law constants compromise equilibrium partitioning calculations of atmospheric oxidation products</span><span class="pub-meta">Atmos. Chem. Phys. 2017, 17, 7529-7540 · <a href="https://doi.org/10.5194/acp-17-7529-2017" rel="noopener" target="_blank">DOI</a></span></div>
-<div class="pub">Wood, S.A., F. Xu, J.M. Armitage, F. Wania.<span class="pub-title">Unravelling the relationship between body mass index and polychlorinated biphenyl concentrations using a mechanistic model</span><span class="pub-meta">Environ. Sci. Technol. 2016, 50, 10055-10064 · <a href="https://doi.org/10.1021/acs.est.6b01961" rel="noopener" target="_blank">DOI</a></span></div>
-<div class="pub">Wood, S.A., J.M. Armitage, M.J. Binnington, F. Wania.<span class="pub-title">Deterministic Modeling of the Exposure of Individual Participants in the National Health and Nutrition Examination Survey (NHANES) to Polychlorinated Biphenyls</span><span class="pub-meta">Environ. Sci.: Processes Impacts 2016, 18, 1157-1168 · <a href="https://doi.org/10.1039/C6EM00424E" rel="noopener" target="_blank">DOI</a></span></div>
-<div class="pub">Mirali, M., S.J. Ambrose, S.A. Wood, A. Vandenberg, R.W. Purves.<span class="pub-title">Development of a fast extraction method and optimization of liquid chromatography–mass spectrometry for the analysis of phenolic compounds in lentil seed coats</span><span class="pub-meta">J. Chrom. B 2014, 969, 149-161 · <a href="https://doi.org/10.1016/j.jchromb.2014.08.007" rel="noopener" target="_blank">DOI</a></span></div>
-</section>
-<section class="section" id="teaching">
-<div class="section-head"><h2>Teaching Experience</h2></div>
-<div class="teaching-group"><h3>University of Toronto <span class="org">(Graduate Teaching Assistant)</span></h3><ul>
-<li>Laboratory TA, Organic Chemistry II (CHMB42), Summer 2016, 40 hours instruction</li>
-<li>Tutorial TA, Introduction to Scientific Computing (PSCB57), Fall 2015, 22 hours instruction</li>
-<li>Tutorial TA, Introduction to Programming (CSCA20), Fall 2015, 22 hours instruction</li>
-<li>Tutorial TA, Introduction to Scientific Computing (PSCB57), Fall 2014, 11 hours instruction</li>
-<li>Laboratory TA, Organic Chemistry I (CHMB41), Winter 2014, 66 hours instruction</li>
-<li>Laboratory TA, Organic Chemistry I (CHMB41), Fall 2013, 44 hours instruction</li>
-<li>Tutorial TA, Thermodynamics and Kinetics (CHMB20), Fall 2013, 17 hours instruction</li>
-</ul></div>
-<div class="teaching-group"><h3>Carleton University <span class="org">(Undergraduate Teaching Assistant)</span></h3><ul>
-<li>Laboratory TA, Organic Chemistry I (CHEM2203), Summer 2013, 33 hours instruction</li>
-<li>Laboratory TA, Organic Chemistry II (CHEM2204), Winter 2013, 33 hours instruction</li>
-<li>Laboratory TA, General Chemistry II (CHEM1002), Winter 2013, 33 hours instruction</li>
-<li>Laboratory TA, General Chemistry I (CHEM1001), Fall 2012, 33 hours instruction</li>
-</ul></div>
-</section>
-</main>
-</div>
-<footer>© Stephen Wood, 2026</footer>
-<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "4973c02eadee41f9b10ef1783a3bae6a"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
-</body>
-</html>

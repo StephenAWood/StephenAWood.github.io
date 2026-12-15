@@ -1,47 +1,38 @@
 ---
-permalink: /photography.html
+layout: page
+title: Photography — Stephen Wood
+description: Landscapes, travel and outdoor photography by Stephen Wood.
+section: photography
+photo_preview: true
+permalink: /photography/
 ---
-<!DOCTYPE html>
-
-<html lang="en">
-<head>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚛️%3C/text%3E%3C/svg%3E">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Landscapes, travel and outdoor photography by Stephen Wood." name="description"/>
-<meta property="og:type" content="website"/>
-<meta property="og:title" content="Photography — Stephen Wood"/>
-<meta property="og:description" content="Landscapes, travel and outdoor photography by Stephen Wood."/>
-<meta property="og:url" content="{{ '/photography.html' | absolute_url }}"/>
-<meta name="twitter:card" content="summary"/>
-<title>Photography — Stephen Wood</title>
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/photo-preview.css">
-<script defer src="/assets/photo-preview.js"></script>
-</head>
-<body>
-<header class="topbar">
-<div class="nav">
-<a class="brand" href="index.html">Stephen Wood</a>
-<nav aria-label="Main navigation">
-<a href="index.html#about">About</a><a href="index.html#education">Education</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Publications</a><a href="index.html#teaching">Teaching</a>
-<a href="photography.html">Photography</a><a href="/writing/">Writing</a></nav>
+<p class="eyebrow">Personal work</p>
+<h1>Photography</h1>
+<p class="lead">Landscapes, travel and the outdoors.</p>
+<div class="gallery" id="gallery">
+  {% assign paths = site.static_files | map: 'path' %}
+  {% assign photos = site.static_files | sort: 'path' | reverse %}
+  {% for photo in photos %}
+    {% unless photo.path contains '/images/photography/' %}{% continue %}{% endunless %}
+    {% assign ext = photo.extname | downcase %}
+    {% unless ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' %}{% continue %}{% endunless %}
+    {% assign label = photo.basename | replace: '-', ' ' | replace: '_', ' ' %}
+    {% assign caption = site.data.photo_captions[photo.name] | default: label %}
+    {% assign small = photo.path | replace_first: '/images/photography/', '/images/thumbnails/360/' | append: '.webp' %}
+    {% assign large = photo.path | replace_first: '/images/photography/', '/images/thumbnails/720/' | append: '.webp' %}
+    <figure>
+      <a href="{{ photo.path | relative_url | escape }}" class="photo-preview">
+        <img
+          {% if paths contains small and paths contains large %}
+            src="{{ small | relative_url | escape }}"
+            srcset="{{ small | relative_url | escape }} 360w, {{ large | relative_url | escape }} 720w"
+            sizes="auto, (max-width: 480px) calc(100vw - 44px), (max-width: 650px) calc((100vw - 60px) / 2), (max-width: 768px) calc((100vw - 80px) / 2), (max-width: 914px) calc((100vw - 104px) / 3), 270px"
+          {% else %}
+            src="{{ photo.path | relative_url | escape }}"
+          {% endif %}
+          width="360" height="360" alt="{{ caption | escape }}" loading="lazy" decoding="async">
+      </a>
+      <figcaption>{{ caption | escape }}</figcaption>
+    </figure>
+  {% endfor %}
 </div>
-</header>
-<div class="wrap" id="top">
-<main><p class="eyebrow">Personal work</p><h1>Photography</h1><p class="lead">Landscapes, travel and the outdoors.</p><div class="gallery" id="gallery">
-{% assign photos = site.static_files | sort: 'path' | reverse %}
-{% for photo in photos %}
-{% assign ext = photo.extname | downcase %}
-{% if photo.path contains '/images/photography/' %}
-{% if ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' %}
-{% assign label = photo.basename | replace: '-', ' ' | replace: '_', ' ' %}
-{% assign caption = site.data.photo_captions[photo.name] | default: label %}
-<figure><a href="{{ photo.path | relative_url | escape }}" class="photo-preview"><img src="{{ photo.path | relative_url | escape }}" alt="{{ caption | escape }}" loading="lazy" decoding="async"></a><figcaption>{{ caption | escape }}</figcaption></figure>
-{% endif %}{% endif %}{% endfor %}
-</div></main>
-</div>
-<footer>© Stephen Wood, 2026</footer>
-<!-- Cloudflare Web Analytics --><script data-cf-beacon='{"token": "4973c02eadee41f9b10ef1783a3bae6a"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script><!-- End Cloudflare Web Analytics -->
-</body>
-</html>

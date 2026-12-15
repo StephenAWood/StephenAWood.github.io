@@ -62,14 +62,22 @@ nav a,.contact a {
     font-size:14px;
     text-decoration:none;
 }
+nav a[aria-current],
+nav a:hover,
+.contact a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+}
+
 .wrap {
     max-width:1100px;
     margin:auto;
     padding:64px 32px 80px;
 }
-aside {
+.profile {
     display:grid;
-    grid-template-columns:1fr 150px;
+    grid-template-columns:minmax(0, 1fr) 150px;
     column-gap:36px;
     align-items:center;
     padding-bottom:48px;
@@ -86,7 +94,7 @@ aside {
 }
 h1 {
     font-size:clamp(42px,7vw,76px);
-    letter-spacing:-.065em;
+    letter-spacing: -0.02em;
     line-height:1.05;
     margin:0 0 12px;
     font-weight:650;
@@ -126,6 +134,69 @@ p {
     color:var(--muted);
     font-weight:600;
 }
+/* About */
+
+.about {
+    max-width: 820px;
+}
+
+.bio {
+    max-width: 66ch;
+    font-size: 17px;
+}
+
+.bio .lead {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.cv-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+/* Curriculum vitae */
+
+.cv {
+    overflow-wrap: anywhere;
+}
+
+.cv-header .eyebrow {
+    margin-bottom: 8px;
+}
+
+.cv-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 24px;
+    align-items: baseline;
+}
+
+.cv-links a[download] {
+    font-weight: 600;
+}
+
+.cv-header nav {
+    gap: 8px 22px;
+    margin: 24px 0 44px;
+    padding: 14px 0;
+    border-block: 1px solid var(--line);
+}
+
+.cv-header nav a {
+    font-weight: 600;
+}
+
+.cv .entry > div {
+    min-width: 0;
+}
+
+.cv .section:last-child {
+    margin-bottom: 0;
+}
+
 .section {
     margin-bottom:56px;
 }
@@ -172,17 +243,6 @@ footer {
     color:var(--muted);
     font-size:13px;
 }
-.gallery {
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-    gap:24px;
-}
-.gallery img {
-    width:100%;
-    height:auto;
-    display:block;
-    border-radius:4px;
-}
 figure {
     margin:0;
 }
@@ -203,9 +263,19 @@ figcaption {
     .wrap {
         padding:36px 22px;
     }
-    aside {
-        grid-template-columns:1fr 88px;
+    .profile {
+        grid-template-columns:minmax(0, 1fr) 88px;
         gap:12px;
+        margin-bottom: 30px;
+        padding-bottom: 30px;
+    }
+    .profile h1 {
+        font-size: clamp(32px, 8vw, 42px);
+        margin: 0;
+    }
+    .role {
+        font-size: 16px;
+        margin: 0;
     }
     .headshot {
         width:88px;
@@ -225,11 +295,51 @@ figcaption {
     }
 }
 @media print {
+    :root {
+        color-scheme: light;
+        --bg: white;
+        --ink: black;
+        --muted: #454b47;
+        --line: #ccc;
+        --accent: #285943;
+        --panel: #f0f1eb;
+    }
     nav,.contact {
         display:none;
     }
     .wrap {
         padding:0;
+    }
+    .topbar, footer, .cv-links a[download] {
+        display: none;
+    }
+    .cv {
+        font-size: 10pt;
+        line-height: 1.4;
+    }
+    .cv-header, .cv .section {
+        margin-bottom: 18pt;
+    }
+    .cv-header .eyebrow {
+        font-size: 16pt;
+        text-transform: none;
+        letter-spacing: normal;
+    }
+    .cv h1, .cv h2 {
+        font-size: 15pt;
+        letter-spacing: normal;
+        margin-bottom: 6pt;
+    }
+    .cv .section-head, .cv h3 {
+        break-after: avoid;
+        margin-bottom: 6pt;
+    }
+    .cv .entry, .cv .pub {
+        margin-bottom: 6pt;
+        padding: 4pt 0;
+    }
+    .cv .pub-title {
+        font-size: 12pt;
     }
     .entry,.pub {
         break-inside:avoid;
@@ -259,14 +369,6 @@ figcaption {
 
 .post-row h2 a {
     text-decoration: none;
-}
-
-.article-body img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin: 24px auto;
-    border-radius: 3px;
 }
 
 .article-body figure {
