@@ -96,9 +96,10 @@ __END__
 \vspace{6pt plus 3fill}
 <% end -%>
 <% end -%>
-<% end -%>
-\vspace{10pt}
+<% if id == 'experience' -%>
 \newpage
+<% end -%>
+<% end -%>
 \fontsize{10.5}{13.7}\selectfont
 \heading{Peer-reviewed publications}
 <% cv.css('.pub').each do |paper| -%>
@@ -108,7 +109,7 @@ __END__
 <%= tex(authors).sub(author) { "\\textbf{#{author}}" } %>\par
 {\color{muted}<%= label(paper,'.pub-meta').delete_suffix(' · DOI') %> \quad
 \href{<%= doi %>}{doi:<%= doi.delete_prefix('https://doi.org/') %>}}\par
-\vspace{10pt plus 2fill}
+\vspace{4pt plus 2fill}
 <% end -%>
 \heading{Teaching experience}
 <% cv.css('.teaching-group').each do |school| -%>
@@ -118,6 +119,6 @@ __END__
 <% kind, course, term, hours = row.text.split(', '); -%>
 \makebox[72pt][l]{\color{muted}<%= tex(term) %>}\makebox[77pt][l]{<%= tex(kind) %>}<%= tex(course) %>\hfill <%= tex(hours.delete_suffix(' instruction')) %>\par
 <% end -%>
-\vspace{10pt plus 1fill}
+\vspace{5pt plus 1fill}
 <% end -%>
 \end{document}
